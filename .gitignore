@@ -1,0 +1,39 @@
+# Node & general
+node_modules/
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+back/.env
+front/.env
+
+# Build output
+dist/
+build/
+front/build/
+
+# Caches and coverage
+.cache/
+.parcel-cache/
+.next/
+coverage/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local config
+*.local
+
+# Uploads (runtime artifacts)
+back/upload/
+
+
